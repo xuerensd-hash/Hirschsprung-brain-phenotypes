@@ -1,0 +1,24 @@
+gene,ensembl_id,tier,chr,start_hg19,end_hg19,start_hg38,end_hg38,strand,gene_length_bp,coord_source_hg19,coord_source_hg38,accessed
+RET,ENSG00000165731,Green,10,43572475,43625799,43077026,43130351,+,53325,grch37.rest.ensembl.org (rel75 archive),rest.ensembl.org (rel116),2026-07-29
+EDNRB,ENSG00000136160,Green,13,78469616,78493903,77895481,77975529,-,24288,grch37.rest.ensembl.org (rel75 archive),rest.ensembl.org (rel116),2026-07-29
+EDN3,ENSG00000124205,Green,20,57875482,57901047,59300213,59325992,+,25566,grch37.rest.ensembl.org (rel75 archive),rest.ensembl.org (rel116),2026-07-29
+SOX10,ENSG00000100146,Green,22,38366693,38383429,37970686,37987422,-,16737,grch37.rest.ensembl.org (rel75 archive),rest.ensembl.org (rel116),2026-07-29
+PHOX2B,ENSG00000109132,Green,4,41746099,41750987,41744082,41748887,-,4889,grch37.rest.ensembl.org (rel75 archive),rest.ensembl.org (rel116),2026-07-29
+ZEB2,ENSG00000169554,Green,2,145141648,145282147,144364364,144521057,-,140500,grch37.rest.ensembl.org (rel75 archive),rest.ensembl.org (rel116),2026-07-29
+KIFBP,ENSG00000198954,Green,10,70748487,70776738,68988732,69043544,+,28252,grch37.rest.ensembl.org (rel75 archive) via ENSG lookup,rest.ensembl.org (rel116),2026-07-29
+L1CAM,ENSG00000198910,Green,X,153126969,153174677,153861511,153886204,-,47709,grch37.rest.ensembl.org (rel75 archive),rest.ensembl.org (rel116),2026-07-29
+GDNF,ENSG00000168621,Amber,5,37812779,37839788,37812677,37840063,-,27010,grch37.rest.ensembl.org (rel75 archive),rest.ensembl.org (rel116),2026-07-29
+NRG1,ENSG00000157168,Amber,8,31496902,32622548,31639222,32855666,+,1125647,grch37.rest.ensembl.org (rel75 archive),rest.ensembl.org (rel116),2026-07-29
+NRG3,ENSG00000185737,Amber,10,83635070,84746935,81874578,82987179,+,1111866,grch37.rest.ensembl.org (rel75 archive),rest.ensembl.org (rel116),2026-07-29
+SEMA3C,ENSG00000075223,Amber,7,80371854,80551675,80742538,80922393,-,179822,grch37.rest.ensembl.org (rel75 archive),rest.ensembl.org (rel116),2026-07-29
+SEMA3D,ENSG00000153993,Amber,7,84624869,84816171,84995193,85187068,-,191303,grch37.rest.ensembl.org (rel75 archive),rest.ensembl.org (rel116),2026-07-29
+ECE1,ENSG00000117298,Amber,1,21543740,21671997,21217247,21345912,-,128258,grch37.rest.ensembl.org (rel75 archive),rest.ensembl.org (rel116),2026-07-29
+GFRA1,ENSG00000151892,Amber,10,117816444,118032979,116056925,116276803,-,216536,grch37.rest.ensembl.org (rel75 archive),rest.ensembl.org (rel116),2026-07-29
+DHCR7,ENSG00000172893,Amber,11,71139239,71163914,71428193,71452868,-,24676,grch37.rest.ensembl.org (rel75 archive),rest.ensembl.org (rel116),2026-07-29
+NKX2-1,ENSG00000136352,Amber,14,36985602,36990354,36516392,36521149,-,4753,grch37.rest.ensembl.org (rel75 archive),rest.ensembl.org (rel116),2026-07-29
+CELSR3,ENSG00000008300,Amber,3,48673902,48700348,48636463,48662886,-,26447,grch37.rest.ensembl.org (rel75 archive),rest.ensembl.org (rel116),2026-07-29
+DENND3,ENSG00000105339,Amber,8,142127377,142205907,141117278,141195808,+,78531,grch37.rest.ensembl.org (rel75 archive),rest.ensembl.org (rel116),2026-07-29
+NCLN,ENSG00000125912,Amber,19,3185561,3209573,3185563,3209575,+,24013,grch37.rest.ensembl.org (rel75 archive),rest.ensembl.org (rel116),2026-07-29
+NUP98,ENSG00000110713,Amber,11,3692313,3819022,3671083,3797792,-,126710,grch37.rest.ensembl.org (rel75 archive),rest.ensembl.org (rel116),2026-07-29
+TBATA,ENSG00000166220,Amber,10,72530995,72545157,70771238,70785401,-,14163,grch37.rest.ensembl.org (rel75 archive),rest.ensembl.org (rel116),2026-07-29
+VCL,ENSG00000035403,Amber,10,75757872,75879918,73995193,74123073,+,122047,grch37.rest.ensembl.org (rel75 archive),rest.ensembl.org (rel116),2026-07-29

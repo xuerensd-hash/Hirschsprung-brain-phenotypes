@@ -1,0 +1,42 @@
+script,output_file,submitted_item,description
+R/01_instruments_and_harmonisation.R,S1A_instruments.csv,Additional file - Table S1,Instrument list with per-variant F and observed-scale R2
+R/01_instruments_and_harmonisation.R,S1B_selection_parameters.csv,Additional file - Table S1,Instrument selection parameters
+R/01_instruments_and_harmonisation.R,S1C_selection_flow.csv,Additional file - Table S1,Variant counts at each selection stage
+R/01_instruments_and_harmonisation.R,S2A_harmonisation_flow.csv,Additional file - Table S2,"Direct, proxied and retained variant counts per outcome"
+R/01_instruments_and_harmonisation.R,S2B_proxy_log.csv,Additional file - Table S2,Proxy search record for every index variant
+R/02_mendelian_randomisation.R,S3_primary_MR.csv,Table 1 and Figure 2,Primary IVW estimates with Cochran Q and multiplicity
+R/02_mendelian_randomisation.R,S4A_cochran_Q.csv,Additional file - Table S4,Cochran Q per outcome
+R/02_mendelian_randomisation.R,S4B_egger_intercept.csv,Additional file - Table S4,MR-Egger intercept test
+R/02_mendelian_randomisation.R,S4C_mr_presso.csv,Additional file - Table S4,MR-PRESSO global and outlier-corrected results
+R/02_mendelian_randomisation.R,S4D_mr_raps.csv,Additional file - Table S4,MR-RAPS estimates
+R/02_mendelian_randomisation.R,S4E_steiger.csv,Additional file - Table S4,Steiger directionality under three prevalence scenarios
+R/02_mendelian_randomisation.R,S4F_alternative_estimators.csv,Additional file - Table S4,Weighted median and MR-Egger slope estimates
+R/02_mendelian_randomisation.R,S5A_leave_one_out.csv,Figure 3B,Leave-one-instrument-out re-estimation
+R/02_mendelian_randomisation.R,S5B_single_snp.csv,Figure 3A,Per-instrument Wald ratios and IVW weight fractions
+R/02_mendelian_randomisation.R,S5C_harmonisation_version.csv,Additional file - Table S5,IVW estimate under each harmonisation version
+R/02_mendelian_randomisation.R,S5D_locus_removal.csv,Figure 3C and 3D,Locus-informed removal at three window widths
+R/02_mendelian_randomisation.R,S5E_calibration.csv,Additional file - Table S5,Same-count deletion calibration
+R/02_mendelian_randomisation.R,S5E_removed_instruments.csv,Additional file - Table S5,Instruments removed by each panel and window
+R/02_mendelian_randomisation.R,S6A_external_consistency.csv,Additional file - Table S6,External comparison and concordance classification
+R/02_mendelian_randomisation.R,S6B_endpoints.csv,Additional file - Table S6,External endpoint definitions
+R/03_colocalisation.R,S7A_coloc.csv,Additional file - Table S7,Regional colocalisation posteriors for every gene by outcome pair
+R/03_colocalisation.R,S7B_p12_sweep.csv,Additional file - Table S7,Prior sensitivity over 41 values of p12
+R/03_colocalisation.R,S7C_chr1_susie.csv,Additional file - Table S7,Post hoc multi-signal analysis of the chr1 block
+R/03_colocalisation.R,S7C_credible_sets.csv,Additional file - Table S7,Credible-set variants from the post hoc fine-mapping
+R/04_cell_type_enrichment.R,S8A_hscr23.csv,Figure 4A,Cell-type enrichment for the 23-gene panel
+R/04_cell_type_enrichment.R,S8B_green8.csv,Figure 4B,Cell-type enrichment for the nested Green-tier panel
+R/04_cell_type_enrichment.R,S8C_leave_one_gene_out.csv,Additional file - Table S8,Leave-one-gene-out enrichment
+R/04_cell_type_enrichment.R,S8F_panel_reference_overlap.csv,Additional file - Table S8,Panel symbol reconciliation against the expression reference
+R/04_cell_type_enrichment.R,S8G_stability.csv,Additional file - Table S8,Monte-Carlo stability check at the reduced replicate count
+R/04_cell_type_enrichment.R,S8D_gene_size_control.csv,Additional file - Table S8,Gene-size control arms
+R/04_cell_type_enrichment.R,S8E_matching_quality.csv,Additional file - Table S8,Diagnostics for the matched sampling arm
+R/02_mendelian_randomisation.R,S10A_power.csv,Additional file - Table S10,Minimum detectable effects at 80 per cent power
+R/02_mendelian_randomisation.R,S10C_threshold_sensitivity.csv,Additional file - Table S10,IVW estimates at stricter instrument thresholds
+R/01_instruments_and_harmonisation.R,replication/<outcome>_<endpoint>.rds,Additional file - Table S6,Harmonised external comparison datasets
+R/02_mendelian_randomisation.R,S10B_cp_case_fraction_sensitivity.csv,Additional file - Table S10,Paralytic-syndromes directionality across case-fraction assumptions
+not generated,inst/hscr23_panel.csv,Additional file - Table S9,PanelApp evidence tiers and gene coordinates in GRCh37 and GRCh38
+R/05_figures.R,figures/Figure1_study_design,Figure 1,Study design
+R/05_figures.R,figures/Figure2_primary_MR,Figure 2,Primary estimates
+R/05_figures.R,figures/Figure3_instrument_influence,Figure 3,Instrument influence and locus removal
+R/05_figures.R,figures/Figure4_EWCE_fetal_gut,Figure 4,Cell-type enrichment
+R/06_build_ctd.R,inst/ctd_elmentaite_fetal_gut.rds,not submitted,Cell-type reference object used by the enrichment analysis
